@@ -44,22 +44,25 @@ The number of your chosen topic: `#`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of this survey is to examine age's relation to people's perception of popular music. We also expect to understand how their music preferences change across the life course. Information to be collected: current music taste, past music preference, attitudes towards currently popular music.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population: people aged 15+ living in Canada
+Sampling frame: eligible participants recruited through UofT student networks, relevant organizations, social media groups, flyers in community meeting places, word of mouth.
+Sampling unit: individual people completing the survey
+Observational unit: individual people because each person has unique responses to the variables identified in the first question
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
+1. What is your age?
+2. What music genres do you currently listen to?
+3. What music genres have you listened to in the past 5 years?
+4. How often do you listen the current trending music? Do you enjoy it?
+5. Do you feel your previous music taste was more aligned to currently popular music or vice versa?
+6. Where in Canada are you located?
 7. write your question here... (optional)
 8. write your question here... (optional)
 9. write your question here... (optional)
@@ -71,7 +74,21 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: Cross-sectional design
+2. Sample size: Approx 50,000 units used. about 40,000 invitation letters to questionnaire sent, and completed questionnaires were 24,000
+3. Target population: people aged 15+ living in private households in Canda, excluding residents of the territories and full time residents of institutions
+4. Sampling frame: landline and cellular telephone numbers from Censures and admin sources with Stats Can's dwelling frame. Records on the frame were groups of one or more telephone numbers associated with the same address, or a single telephone number when a link to an address could not be established. This frame was designed to improve household coverage for households with telephone numbers.
+5. Survey mode(s) : collected directly from participants using electronic questionnaire or computer-assisted telephone interviews. Proxies not allowed. Completed in English or French. Avereaged out to 44 minutes.
+6. Timeline: reference period was 12 months before interview date.
+7. Response rate: 41.9%
+8. Weights: Person-level weights so results were representative of target population. Bootstrapping weights to estimate sampling error.
+9. Data processing: Stats Can checked for errors, inconsistencies, incorrect questionnaire flow. Automatic and manual edits ewre used.
+10. Cleaning, imputation, etc: Missing/incomplete answeres filled using donor imputation when possible. INcome data also linked to tax records when possible.
+11. Sources of error: sampling error, non-sampling errorm coverage error, resopnse error, processing error
+12. Limitations, known biases, etc: Excludes institutions and territories, so does not represent these groups. Response rate also quite low, may create non-response bias
+13. Link to documentation and any additional sources used:
+https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=4430
+https://www150.statcan.gc.ca/n1/en/catalogue/45250011
 ```
 
 ## Rubric
